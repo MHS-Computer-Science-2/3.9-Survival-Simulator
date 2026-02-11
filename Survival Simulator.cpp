@@ -14,20 +14,28 @@ int main()
 
     cout << "=== SURVIVAL SIMULATOR ===" << endl;
 
-    // Main survival loop
-
+    // Main game loop
     cout << "\n--- Day " << day << " ---" << endl;
 
     // Daily resource loss
-    
-
-    // Choose to rest or forage
 
 
     // If resources run out, lose health
+    cout << "You are starving! -10 Health." << endl;
+
+    cout << "You are dehydrated! -15 Health." << endl;
 
 
-    // Two random events per day
+    // Choose to rest or forage
+    cout << "Do you want to rest today or forage for resources?" << endl;
+
+    cout << "After a good nap you gain +5 health" << endl;
+
+    cout << "You go foraging" << endl;
+
+
+
+    // Two random foraging events
 
     int event = 0;
 
@@ -37,7 +45,8 @@ int main()
 
     cout << "You were injured! -12 health." << endl;
 
-    cout << "Nothing happened." << endl;
+    cout << "You found nothing." << endl;
+
 
 
 
@@ -46,12 +55,12 @@ int main()
     cout << "Food: " << food << endl;
     cout << "Water: " << water << endl;
 
+    // Go to the next day
+    
 
-
-    cout << "\nYou survived " << day << " days." << endl;
+    // Game over. Display final results.
+    cout << "\nYou survived " << day - 1 << " days." << endl;
     cout << "Game Over." << endl;
 
     system("pause");
 }
-
-
