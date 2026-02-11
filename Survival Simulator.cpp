@@ -1,0 +1,52 @@
+#include <iostream>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+
+int main()
+{
+    srand(time(0));
+
+    int health = 100;
+    int food = 50;
+    int water = 40;
+    int day = 1;
+
+    cout << "=== SURVIVAL SIMULATOR ===" << endl;
+
+    // Main survival loop
+
+    cout << "\n--- Day " << day << " ---" << endl;
+
+    // Daily resource loss
+
+
+    // If resources run out, lose health
+
+
+    // Two random events per day
+
+    int event = 0;
+
+    cout << "You found food!" << endl;
+
+    cout << "You found water!" << endl;
+
+    cout << "You were injured!" << endl;
+
+    cout << "Nothing happened." << endl;
+
+
+
+    // Display stats
+    cout << "Health: " << health << endl;
+    cout << "Food: " << food << endl;
+    cout << "Water: " << water << endl;
+
+
+
+    cout << "\nYou survived " << day << " days." << endl;
+    cout << "Game Over." << endl;
+
+    system("pause");
+}
