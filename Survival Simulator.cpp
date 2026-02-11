@@ -28,11 +28,11 @@ int main()
 
     int event = 0;
 
-    cout << "You found food!" << endl;
+    cout << "You found +8 food!" << endl;
 
-    cout << "You found water!" << endl;
+    cout << "You found +6 water!" << endl;
 
-    cout << "You were injured!" << endl;
+    cout << "You were injured! -12 health." << endl;
 
     cout << "Nothing happened." << endl;
 
@@ -50,3 +50,4 @@ int main()
 
     system("pause");
 }
+
