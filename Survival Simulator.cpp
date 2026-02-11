@@ -19,6 +19,9 @@ int main()
     cout << "\n--- Day " << day << " ---" << endl;
 
     // Daily resource loss
+    
+
+    // Choose to rest or forage
 
 
     // If resources run out, lose health
@@ -50,4 +53,5 @@ int main()
 
     system("pause");
 }
+
 
