@@ -8,8 +8,8 @@ int main()
     srand(time(0));
 
     int health = 100;
-    int food = 50;
-    int water = 40;
+    int food = 30;
+    int water = 20;
     int day = 1;
 
     cout << "=== SURVIVAL SIMULATOR ===" << endl;
@@ -17,7 +17,7 @@ int main()
     // Main game loop
     cout << "\n--- Day " << day << " ---" << endl;
 
-    // Daily resource loss
+    // Daily resource loss (-5 food, -4 water)
 
 
     // If resources run out, lose health
@@ -48,7 +48,8 @@ int main()
     cout << "You found nothing." << endl;
 
 
-
+    // Prevent negative stats
+    
 
     // Display stats
     cout << "Health: " << health << endl;
@@ -64,3 +65,4 @@ int main()
 
     system("pause");
 }
+
